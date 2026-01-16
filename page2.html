@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Faculty Feedback - Page 2</title>
+    <link rel="stylesheet" href="yoyo.css">
+</head>
+<body>
+
+    <h1>
+        <img src="https://isu.ac.in/images/logo/ISU-LOGO.webp" class="profile-pic">
+        ITM SKILLS UNIVERSITY FACULTY FEEDBACK FORM
+        <img src="https://isu.ac.in/images/logo/ISU-LOGO.webp" class="profile-pic1">
+    </h1>
+
+    <form>
+
+        <div class="form control">
+            <label>Was the faculty punctual and regular?</label>
+            <select required>
+                <option value="" disabled selected>SELECT OPTION</option>
+                <option>YES</option>
+                <option>NO</option>
+            </select>
+        </div>
+
+        <div class="form control">
+            <label>Was the subject explained clearly?</label>
+            <select required>
+                <option value="" disabled selected>SELECT OPTION</option>
+                <option>YES</option>
+                <option>NO</option>
+                <option>SOMETIMES</option>
+            </select>
+        </div>
+
+        <div class="form control">
+            <label>Did the faculty encourage interaction and questions?</label>
+            <select required>
+                <option value="" disabled selected>SELECT OPTION</option>
+                <option>YES</option>
+                <option>NO</option>
+            </select>
+        </div>
+
+        <div class="form-control">
+            <label>Any additional feedback for the faculty?</label>
+            <textarea placeholder="Your answer"></textarea>
+        </div>
+
+       <button type="button" onclick="goLast()">SUBMIT</button>
+
+<script>
+    function goLast() {
+        window.location.href = "thankyou.html";
+    }
+</script>
+
+
+    </form>
+
+</body>
+</html>

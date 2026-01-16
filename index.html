@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="yoyo.css">
+    </head>
+    <body>
+        <h1>
+            <img src="https://isu.ac.in/images/logo/ISU-LOGO.webp" alt="My Photo" class="profile-pic">
+            ITM SKILLS UNIVERSITY FACULTY FEEDBACK FORM
+            <img src="https://isu.ac.in/images/logo/ISU-LOGO.webp" alt="My Photo" class="profile-pic1">
+        </h1>
+    
+
+        <form id="feedbackForm">
+            <div class="form control">
+            <label for="name">STUDENT NAME:</label>
+            <input type="text" id="name" name="FULL NAME" required>
+            </div>
+            <div class="form control">
+            <label for="email">STUDENT EMAIL</label>
+            <input type="email" id="email" name="EMAIL ADDRESS" required>
+            </div>
+            <div class="form control">
+            <label for="roll">STUDENT ROLL NUMBER:</label>
+            <input type="text" id="roll" name="ROLL NUMBER" required>
+            </div>
+            <div class="form control">
+            <label for="age">STUDENT AGE:</label>
+            <input type="text" id="age" name="AGE" required>
+            </div>
+        </label>
+        <div class="form control">
+            <label for="faculty">FACULTY NAME:</label>
+        <select name="faculty" id="faculty" required>
+            <option value="" disabled selected>SELECT FACULTY NAME</option>
+            <option value="faculty1">POONAM MAM</option>
+            <option value="faculty2">VISHAKHA MAM</option>
+            <option value="faculty3">PRASAD SIR</option>
+            <option value="faculty4">SWAPNIL SIR</option>
+        </select>   
+        </div>
+        <div class="form-control">
+            <label>ACADEMIC YEAR:
+                <small>(Check all that apply)</small>
+            </label>
+            <label for="inp-1">
+                <input type="checkbox" name="inp">2024-2025
+            </label>
+            <label for="inp-2">
+                <input type="checkbox" name="inp">2025-2026
+            </label>
+            <div class="form control">
+            <label for="faculty">SEMESTER 1 SPRINT 1</label>
+        <select name="faculty" id="faculty" required>
+            <option value="" disabled selected>SUBJECTS</option>
+            <option value="faculty1">CSF</option>
+            <option value="faculty2">GIT HUB LINKEDIN</option>
+            <option value="faculty3">PYTHON</option>
+        </select>
+        </div>
+         <div class="form control">
+            <label for="faculty">SEMESTER 1 SPRINT 2</label>
+        <select name="faculty" id="faculty" required>
+            <option value="" disabled selected>SUBJECTS</option>
+            <option value="faculty1">OPERATING SYSTEM</option>
+            <option value="faculty2">HTML5 CSS3</option>
+            <option value="faculty3">JAVASCRIPT</option>
+        </select>
+        </div>
+        <div class="form control">
+            <label for="rating">RATE THE FACULTY:</label>
+            <select name="rating" id="rating" required>
+                <option value="" disabled selected>SELECT RATING</option>
+                <option value="excellent">EXCELLENT</option>
+                <option value="very good">VERY GOOD</option>
+                <option value="good">GOOD</option>
+                <option value="average">AVERAGE</option>
+                <option value="poor">POOR</option>
+            </select>
+        </div>
+        <div class="form-control">
+            <label for="comment">Are you able to perform practical assignments or projects with confidence after the classes? If not, what specific challenges do you face?</label>
+            <textarea name="comment" id="comment" placeholder="Your answer"></textarea>
+        </div>
+        <div class="form-control">
+            <label for="comment">What improvements would you suggest in teaching to enhance your learning experience</label>
+            <textarea name="comment" id="comment" placeholder="Your answer"></textarea>
+        </div>
+      <button type="button" onclick="goNext()">NEXT</button>
+
+<script>
+    function goNext() {
+        window.location.href = "page2.html";
+    }
+</script>
+
+
+        </form>
+    </body>
+</html>

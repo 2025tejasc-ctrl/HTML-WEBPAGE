@@ -1,0 +1,121 @@
+/* Page Background */
+body {
+    margin: 0;
+    padding: 30px;
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: #000000;
+    margin-bottom: 30px;
+    padding: 10px;
+    background-color: #ebb8b8;
+    position: relative;
+    display:flex;
+    justify-content: center;
+}
+.profile-pic {
+    position: fixed;
+    top: 50px;
+    right: 100px;
+    width: 200px;
+    height: 60px;
+    border-radius: 5%;
+
+}
+.profile-pic1 {
+    position: fixed;
+    top: 50px;
+    left: 100px;
+    width: 200px;
+    height: 60px;
+    border-radius: 5%;   
+
+}
+/* Form Box */
+form {
+    max-width: 700px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 20px 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Form Control Wrapper */
+.form.control,
+.form-control {
+    margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #34495e;
+}
+
+/* Inputs, Select, Textarea */
+input[type="text"],
+input[type="email"],
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+/* Focus Effect */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #1a73e8;
+    outline: none;
+    box-shadow: 0 0 6px rgba(4, 0, 255, 0.4);
+}
+
+/* Checkbox Styling */
+input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+/* Checkbox Labels Inline */
+.form-control label input {
+    display: inline;
+}
+
+/* Textarea */
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Submit Button */
+button {
+    width: 100%;
+    background-color: #1a73e8;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Button Hover */
+button:hover {
+    background-color: #0c5fd7;
+}
+
+/* Button Active */
+button:active {
+    transform: scale(0.98);
+}
